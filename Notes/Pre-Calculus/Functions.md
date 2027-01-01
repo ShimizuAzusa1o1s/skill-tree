@@ -41,7 +41,7 @@ We write:
 $$
 f : D \to E
 $$
-to say that $f$ is a function from the domain $D$ to the codomain $E$ ([[precalc_ch01_introduction_to_functions.pdf#page=1|p.1]]).
+to say that $f$ is a function from the domain $D$ to the codomain $E$.
 
 > [!PDF|note] [[precalc_ch01_introduction_to_functions.pdf#page=1&selection=191,0,212,62&color=note|precalc_ch01_introduction_to_functions, p.1]]
 > > *The range is the set of elements $y$ in the codomain such that some $x$ in the domain gives $f(x) = y$. It can be thought of as the **actual outcomes** of the function.*
@@ -261,7 +261,7 @@ Subtraction and multiplication follow the same rule. Division adds one more rest
 | $f/g$ | $\frac{f(x)}{g(x)}$ | $(D_f \cap D_g) - \{x \mid g(x) = 0\}$ |
 
 > [!example] Domain of $\sqrt{x} + 2^x$
-> The domain of $\sqrt{x}$ is $\{x \mid x \geq 0\}$, and the domain of $2^x$ is $\mathbb{R}$. So the domain of the sum is $\{x \mid x \geq 0\} \cap \mathbb{R} = \{x \mid x \geq 0\}$ ([[precalc_ch01_introduction_to_functions.pdf#page=7|p.7]]).
+> The domain of $\sqrt{x}$ is $\{x \mid x \geq 0\}$, and the domain of $2^x$ is $\mathbb{R}$. So the domain of the sum is $\{x \mid x \geq 0\} \cap \mathbb{R} = \{x \mid x \geq 0\}$.
 
 > [!example] Domain of $f - g$ and $fg$ with $f(x) = \sqrt{x}$, $g(x) = \log(4 - x)$
 > The square root needs $x \geq 0$. The logarithm needs $4 - x > 0$, so $x < 4$. Both $f - g$ and $fg$ have the domain $\{x \in \mathbb{R} \mid 0 \leq x < 4\}$.
@@ -333,7 +333,7 @@ A *transformation* moves or stretches a known graph. Each one changes the formul
 > [!PDF|note] [[precalc_ch01_introduction_to_functions.pdf#page=10&selection=358,7,368,28&color=note|precalc_ch01_introduction_to_functions, p.10]]
 > > *To move the graph up by $h$ units, we increase the $y$ value by $h$, and we obtain the new function $y = f(x) + h$.*
 
-A negative $h$ moves the graph down by $|h|$ units ([[precalc_ch01_introduction_to_functions.pdf#page=10|p.10]]).
+A negative $h$ moves the graph down by $|h|$ units.
 
 > [!PDF|important] [[precalc_ch01_introduction_to_functions.pdf#page=10&selection=486,0,553,1&color=important|precalc_ch01_introduction_to_functions, p.10]]
 > > *The new graph is the old graph translated to the right by $k$ units. So if $(x, y)$ is on the new graph, we translate it to the left by $k$ units. The point $(x - k, y)$ lies on the old graph $y = f(x)$. Hence, it satisfies $y = f(x - k)$.*
@@ -460,8 +460,6 @@ To test a function, replace $x$ with $-x$ and simplify.
 > | $\lvert x\rvert$ | $\lvert -x\rvert = \lvert x\rvert$ | Even |
 > | $x^2$ | $(-x)^2 = x^2$ | Even |
 > | $x^3$ | $(-x)^3 = -x^3$ | Odd |
->
-> ([[precalc_ch01_introduction_to_functions.pdf#page=16|p.16]])
 
 > [!PDF|yellow] [[precalc_ch01_introduction_to_functions.pdf#page=16&selection=278,40,298,18&color=yellow|precalc_ch01_introduction_to_functions, p.16]]
 > > *The function $x^k$ is even if $k$ is an even integer. The function $x^k$ is odd if $k$ is an odd integer.*
@@ -546,7 +544,7 @@ An *inverse function* runs a function backward. It takes an output $y$ and retur
 > [!PDF|important] [[precalc_ch01_introduction_to_functions.pdf#page=19&selection=113,0,125,30&color=important|precalc_ch01_introduction_to_functions, p.19]]
 > > *By the definition of a function, for each $y$ only one $x$ is assigned to this $y$. The function should be one-to-one.*
 
-The inverse of $f$ is written $f^{-1}$ ([[precalc_ch01_introduction_to_functions.pdf#page=19|p.19]]).
+The inverse of $f$ is written $f^{-1}$.
 
 > [!warning] $f^{-1}$ Is Not a Reciprocal
 > $f^{-1}(x)$ means the inverse function. It is not $\frac{1}{f(x)}$.
