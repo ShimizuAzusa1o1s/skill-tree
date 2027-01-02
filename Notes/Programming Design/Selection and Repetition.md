@@ -800,9 +800,9 @@ flowchart TD
     B -->|"syntax<br>error"| A
     B -->|"program"| C["Execute"]
     C -->|"runtime<br>error"| A
-    C -->|"outcome"| D["Check the answer"]
+    C -->|"outcome"| D["Check the Answer"]
     D -->|"wrong<br>answer"| A
-    D -->|"correct"| E["Next program"]
+    D -->|"correct"| E["Next Program"]
 ```
 
 ## 7.2 Programming Style

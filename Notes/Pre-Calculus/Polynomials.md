@@ -299,12 +299,12 @@ $$f(x) = a\left(x - \frac{-b + \sqrt{D}}{2a}\right)\left(x - \frac{-b - \sqrt{D}
 
 ```mermaid
 flowchart TD
-    A{"Degree<br>of f?"} -->|"≥ 3"| H["Find one factor,<br>then divide"]
+    A{"Degree<br>of f?"} -->|"≥ 3"| H["Find One Factor,<br>Then Divide"]
     H -->|"repeat"| A
-    A -->|"1"| L["Linear,<br>stop"]
+    A -->|"1"| L["Linear,<br>Stop"]
     A -->|"2"| D{"Sign<br>of D?"}
-    D -->|"D ≥ 0"| C["Two linear<br>factors, stop"]
-    D -->|"D < 0"| I["Irreducible<br>quadratic, stop"]
+    D -->|"D ≥ 0"| C["Two Linear<br>Factors, Stop"]
+    D -->|"D < 0"| I["Irreducible<br>Quadratic, Stop"]
     classDef stop fill:#d6e9fb,stroke:#086ddd,color:#000
     class L,I,C stop
 ```

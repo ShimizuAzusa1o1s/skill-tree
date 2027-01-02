@@ -63,9 +63,9 @@ flowchart LR
     end
     subgraph E["Codomain E"]
         direction TB
-        y1["y₁ · in range"]
-        y2["y₂ · in range"]
-        y3["y₃ · not in range"]
+        y1["y₁ · In Range"]
+        y2["y₂ · In Range"]
+        y3["y₃ · Not in Range"]
     end
     x1 --> y1
     x2 --> y1
@@ -584,9 +584,9 @@ The common shorthand $f^{-1}(x) = \sqrt{x}$ silently picks the first restriction
 
 ```mermaid
 flowchart LR
-    A["Restrict domain<br>so f is one-to-one"] --> B["Find the range<br>= domain of f⁻¹"]
+    A["Restrict Domain<br>So f Is One-to-One"] --> B["Find the Range<br>= Domain of f⁻¹"]
     B --> C["Solve y = f(x)<br>for x"]
-    C --> D["Swap x and y<br>write f⁻¹(x)"]
+    C --> D["Swap x and y<br>Write f⁻¹(x)"]
 ```
 
 The domain and range trade places:
