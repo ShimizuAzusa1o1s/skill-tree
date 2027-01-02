@@ -1,6 +1,6 @@
 ---
 order: 2
-status: todo
+status: done
 prereq: []
 sources:
   - "[[pd_week03_digital_systems.pdf]]"
